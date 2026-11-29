@@ -1,0 +1,7 @@
+# Dependências de desenvolvimento e testes: py -m pip install -r requirements-dev.txt
+-r requirements.txt
+
+pytest==9.2.0
+pytest-cov==7.1.0
+httpx2==2.16.2  # TestClient do FastAPI (substitui o httpx, que o Starlette marcou como obsoleto)
+moto[dynamodb]==5.2.6  # DynamoDB simulado nos testes
